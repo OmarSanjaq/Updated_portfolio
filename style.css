@@ -216,6 +216,7 @@ color: #fff;
 }
 .project-img img {
     width: 100%;
+    background-color: #0F0C05;
 }
 .project-info{
     padding: 1em;
@@ -282,7 +283,13 @@ color: #fff;
     height: 3px;
 }
 
-
+.service-btn{
+    background-color: #161F6D; 
+    padding: 5px; 
+    border-radius:50px;
+    color: #fff;
+    margin:50px;
+}
 
 
 
